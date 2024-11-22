@@ -45,3 +45,5 @@ To begin using WNV-GLUE for comparative genomic analysis, follow these steps:
 
 2.  **Install the WNV Project**\
     Once GLUE is installed, WNV-GLUE can be installed as a prebuilt database or constructed from scratch via a local project build process. The prebuilt database allows for quick setup, while the local build process allows for more customization.
+
+* * * * *
