@@ -3,7 +3,7 @@ WNV-GLUE Wiki: Home Page
 
 **Welcome to the WNV-GLUE User Guide!**
 
-**WNV-GLUE** is an open resource supporting comparative genomic analysis of West Nile virus (WNV), developed using the **[GLUE software framework]()**.
+**WNV-GLUE** is an open resource supporting comparative genomic analysis of West Nile virus (WNV), developed using the **[GLUE software framework](https://github.com/giffordlabcvr/gluetools)**.
 
 **West Nile virus (WNV)** is a mosquito-borne RNA virus from the *Flaviviridae* family, primarily transmitted to humans through the bite of *Culex* mosquitoes. Birds serve as the main reservoir for the virus, with occasional spillover to humans and other mammals, particularly horses, acting as dead-end hosts. First identified in Uganda in 1937, WNV has since spread globally, with significant outbreaks occurring in North America, Europe, and parts of the Middle East. While most human infections are asymptomatic or cause mild flu-like symptoms, a small percentage of cases develop into severe neuroinvasive diseases such as encephalitis, meningitis, or acute flaccid paralysis, particularly in older adults or those with weakened immune systems.
 
