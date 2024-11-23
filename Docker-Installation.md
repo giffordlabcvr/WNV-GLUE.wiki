@@ -40,7 +40,7 @@ Install the pre-built WNV-GLUE dataset into the `gluetools-mysql` container:
 
 
 ```
-docker exec gluetools-mysql installGlueProject.sh WNV_glue
+docker exec gluetools-mysql installGlueProject.sh wnv_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
