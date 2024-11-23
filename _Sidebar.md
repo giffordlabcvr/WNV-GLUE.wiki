@@ -17,11 +17,6 @@
 6. **[[Variations]]**
 7. **[[Scripting Layer]]**
 
-## WNV Core Project
-
-1. **[Schema Extensions](https://github.com/giffordlabcvr/WNV-GLUE/wiki/Database-Schema-Extensions)**
-2. **[[Genome Features]]**
-3. **[[Sequences And Data]]**
 
 ## Reference
 
