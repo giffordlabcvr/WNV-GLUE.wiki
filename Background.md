@@ -8,6 +8,6 @@ WNV's global spread is facilitated by long-distance bird migrations, emphasizing
 
 ## WNV-GLUE and the Need for Genomic Surveillance
 
-WNV-GLUE was developed to address the gaps in genomic data and facilitate research on WNV transmission and evolution. By leveraging GLUE's capabilities, WNV-GLUE provides an open, standardized framework for managing genomic and epidemiological data, supporting phylogenetic and phylogeographic analyses, and promoting collaborative research. This tool aims to empower researchers and public health professionals to explore the spatiotemporal spread of WNV, identify regions requiring targeted surveillance, and contribute to a global understanding of this significant arbovirus.
+WNV-GLUE was developed to address the gaps in genomic data and facilitate research on WNV transmission and evolution. By leveraging GLUE's capabilities, WNV-GLUE provides an open, standardized framework for managing genomic and epidemiological data, supporting phylogenomic analyses, and promoting collaborative research. This tool aims to provide researchers and public health professionals with open resources for  exploring the spatiotemporal spread of WNV, identify regions requiring targeted surveillance, and contribute to a global understanding of this significant arbovirus.
 
 * * * * *
