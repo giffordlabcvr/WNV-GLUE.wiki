@@ -6,6 +6,9 @@ While most WNV infections are asymptomatic, the virus can result in severe neuro
 
 WNV's global spread is facilitated by long-distance bird migrations, emphasizing the interconnectedness of regions and the need for an international One Health surveillance network. Such a network could bridge gaps in understanding WNV transmission routes, foster early outbreak detection, and support targeted public health interventions. Through collaborative efforts and enhanced genomic surveillance, it is possible to address knowledge gaps and improve global preparedness against this zoonotic arbovirus.
 
+
+* * * * *
+
 ## WNV-GLUE and the Need for Genomic Surveillance
 
 WNV-GLUE was developed to address the gaps in genomic data and facilitate research on WNV transmission and evolution. By leveraging GLUE's capabilities, WNV-GLUE provides an open, standardized framework for managing genomic and epidemiological data, supporting phylogenomic analyses, and promoting collaborative research. This tool aims to provide researchers and public health professionals with open resources for  exploring the spatiotemporal spread of WNV, identify regions requiring targeted surveillance, and contribute to a global understanding of this significant arbovirus.
