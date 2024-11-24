@@ -11,7 +11,7 @@ WNV-GLUE Wiki: Home Page
 
 * * * * *
 
-### Key Features
+## Key Features
 
 -   **Comprehensive Database**\
     WNV-GLUE integrates genome feature definitions, reference genome sequences, multiple sequence alignments, and standardized metadata for all WNV sequences.
@@ -36,7 +36,7 @@ WNV-GLUE Wiki: Home Page
 
 * * * * *
 
-### Getting Started
+## Getting Started
 
 To begin using WNV-GLUE for comparative genomic analysis, follow these steps:
 
