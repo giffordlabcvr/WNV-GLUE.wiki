@@ -7,7 +7,9 @@
 5. **[Docker Installation](https://github.com/giffordlabcvr/WNV-GLUE/wiki/Docker-Installation)**
 6. **[Usage](https://github.com/giffordlabcvr/WNV-GLUE/wiki/Usage-Overview)**
 
-## GLUE Concepts
+* * * * *
+
+## GLUE User Guide
 
 1. **[[Project Data Model]]**
 2. **[[Command Layer]]**
@@ -18,7 +20,7 @@
 7. **[[Scripting Layer]]**
 
 
-## Reference
+## GLUE Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
