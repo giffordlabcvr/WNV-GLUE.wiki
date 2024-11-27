@@ -7,6 +7,12 @@
 5. **[Docker Installation](https://github.com/giffordlabcvr/WNV-GLUE/wiki/Docker-Installation)**
 6. **[Usage](https://github.com/giffordlabcvr/WNV-GLUE/wiki/Usage-Overview)**
 
+## Core Project
+
+1. **[[Schema Extensions]]**
+2. **[[Project Data]]**
+3. **[[Genotyping Tools]]**
+
 * * * * *
 
 ## GLUE User Guide
