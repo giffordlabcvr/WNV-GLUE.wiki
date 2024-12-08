@@ -13,8 +13,6 @@
 2. **[[Project Data]]**
 3. **[[Genotyping Tools]]**
 
-* * * * *
-
 
 * * * * *
 
